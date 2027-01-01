@@ -3,221 +3,117 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Samarjit Narayan — Head of Engineering - Backend | Distributed Systems &amp; Cloud Platforms</title>
+  <title>Samarjit Narayan — Engineering Leader</title>
   <style>
-    :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #1d4ed8;
-      --accent-soft: #eff6ff;
-      --border: #e2e8f0;
-    }
+    :root { --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #475569; --accent: #1d4ed8; --accent-soft: #eff6ff; --border: #e2e8f0; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     .container { max-width: 920px; margin: 0 auto; padding: 48px 24px 64px; }
-    header {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 36px;
-      margin-bottom: 28px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
-    }
-    .badge {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-      letter-spacing: 0.02em;
-    }
-    h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 6px; }
-    .subtitle { font-size: 1.08rem; color: var(--muted); font-weight: 500; margin-bottom: 18px; }
-    .bio { color: #334155; font-size: 0.98rem; max-width: 78ch; margin-bottom: 22px; }
+    header, section { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 32px; margin-bottom: 24px; }
+    .badge { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 0.78rem; font-weight: 600; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+    h1 { font-size: 2rem; font-weight: 700; margin-bottom: 6px; }
+    .subtitle { font-size: 1.05rem; color: var(--muted); font-weight: 500; margin-bottom: 16px; }
+    .bio { color: #334155; font-size: 0.96rem; margin-bottom: 20px; }
     .links { display: flex; flex-wrap: wrap; gap: 12px; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      padding: 9px 16px;
-      border-radius: 8px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: var(--surface);
-      transition: all 0.15s ease;
-    }
+    .btn { padding: 9px 16px; border-radius: 8px; font-size: 0.88rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border); color: var(--text); background: var(--surface); }
     .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08); }
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
-      gap: 16px;
-      margin-bottom: 28px;
-    }
-    .metric-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-    }
-    .metric-val { font-size: 1.5rem; font-weight: 700; color: var(--accent); line-height: 1.2; }
-    .metric-lbl { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
-    section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 30px 36px;
-      margin-bottom: 24px;
-    }
-    h2 {
-      font-size: 1.15rem;
-      font-weight: 700;
-      margin-bottom: 18px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-    }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-    .card {
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 18px 20px;
-      background: #fcfdff;
-    }
-    .card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 6px; color: var(--text); }
-    .card p { font-size: 0.9rem; color: var(--muted); }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .metric-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .metric-val { font-size: 1.45rem; font-weight: 700; color: var(--accent); }
+    .metric-lbl { font-size: 0.84rem; color: var(--muted); margin-top: 4px; }
+    h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .card { border: 1px solid var(--border); border-radius: 10px; padding: 18px; background: #fcfdff; }
+    .card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 6px; }
+    .card p, .role-desc { font-size: 0.9rem; color: var(--muted); }
     .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .tag {
-      font-size: 0.78rem;
-      background: #f1f5f9;
-      color: #334155;
-      padding: 4px 10px;
-      border-radius: 6px;
-      font-weight: 500;
-    }
+    .tag { font-size: 0.78rem; background: #f1f5f9; color: #334155; padding: 4px 10px; border-radius: 6px; font-weight: 500; }
     .timeline-item { margin-bottom: 18px; }
-    .timeline-item:last-child { margin-bottom: 0; }
-    .role-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; font-weight: 600; }
-    .role-org { color: var(--accent); font-size: 0.92rem; margin-bottom: 4px; }
-    .role-desc { font-size: 0.92rem; color: var(--muted); }
-    footer { text-align: center; font-size: 0.84rem; color: var(--muted); margin-top: 32px; }
-    @media (max-width: 600px) {
-      header, section { padding: 24px 20px; }
-      h1 { font-size: 1.65rem; }
-    }
+    .role-head { display: flex; justify-content: space-between; flex-wrap: wrap; font-weight: 600; }
+    .role-org { color: var(--accent); font-size: 0.9rem; margin-bottom: 4px; }
+    footer { text-align: center; font-size: 0.84rem; color: var(--muted); margin-top: 28px; }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <span class="badge">Bengaluru, India • Open to Engineering Leadership Roles</span>
+      <span class="badge">Bengaluru, India • Open to Leadership Roles</span>
       <h1>Samarjit Narayan</h1>
-      <div class="subtitle">Head of Engineering - Backend | High-Scale Distributed Systems &amp; Cloud Platforms • IIM Bangalore EGMP ’26</div>
-      <p class="bio">
-        Engineering &amp; Architecture Leader with 20 years of software engineering experience, including 10+ years
-        scaling global cross-functional engineering organizations across India and the UK and 5+ years leading managers
-        and squad leads across Java 17 / Spring Boot 3.4 distributed systems, multi-cloud platforms (AWS &amp; Azure),
-        SRE/DORA governance, and AI-accelerated delivery with measurable business impact.
-      </p>
+      <div class="subtitle">Director of Engineering | Senior Engineering Manager | Cloud &amp; AI-Native Leader | IIM Bangalore EGMP ’26</div>
+      <p class="bio">Engineering leader with 20 years of software experience and 10+ years scaling UK-India engineering teams (33+ engineers) across cloud platforms, microservices, and AI-enabled delivery.</p>
       <div class="links">
-        <a class="btn btn-primary" href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn Profile</a>
+        <a class="btn btn-primary" href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn" href="mailto:samarjit.narayan@gmail.com">samarjit.narayan@gmail.com</a>
         <a class="btn" href="tel:+919880270546">+91 98802 70546</a>
       </div>
     </header>
 
     <div class="metrics">
-      <div class="metric-card">
-        <div class="metric-val">33 Engineers</div>
-        <div class="metric-lbl">5 FTE leads/managers + 28 engineers led across Bengaluru &amp; UK</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-val">$14M Saved</div>
-        <div class="metric-lbl">Zero-downtime migration of 3 mission-critical apps in 3 months</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-val">£115K+ Impact</div>
-        <div class="metric-lbl">£100K+ zero-to-one modernization + ~£15K/yr AWS FinOps savings</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-val">7 Platforms</div>
-        <div class="metric-lbl">Mission-critical pricing, rating &amp; transactional systems owned</div>
-      </div>
+      <div class="metric-card"><div class="metric-val">33+ Engineers</div><div class="metric-lbl">5 leads/specialists + 28 engineers led across 7 apps</div></div>
+      <div class="metric-card"><div class="metric-val">$14M Saved</div><div class="metric-lbl">Zero-downtime 3-month cloud cutover of 3 platforms</div></div>
+      <div class="metric-card"><div class="metric-val">£115K+ Impact</div><div class="metric-lbl">£100K+ AI modernization + ~£15K/yr FinOps savings</div></div>
+      <div class="metric-card"><div class="metric-val">20 Years</div><div class="metric-lbl">Backend systems, cloud architecture &amp; engineering leadership</div></div>
     </div>
 
     <section>
-      <h2>Selected Architecture &amp; Delivery Case Studies</h2>
+      <h2>Architecture &amp; Delivery Highlights</h2>
       <div class="grid-2">
         <div class="card">
-          <h3>Zero-Downtime Regulatory Cloud Migrations</h3>
-          <p>Directed multi-cloud architecture and cutover of three mission-critical applications within a strict 3-month window using blue/green deployment and automated SLO monitoring, avoiding $14M in audit penalties.</p>
-          <div class="tags"><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Blue/Green Cutover</span><span class="tag">Observability</span></div>
+          <h3>Zero-Downtime Cloud Migrations</h3>
+          <p>Led architecture, cutover, and SLO observability for a 3-month migration of three critical platforms, avoiding $14M in regulatory penalties.</p>
+          <div class="tags"><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Blue/Green</span><span class="tag">Observability</span></div>
         </div>
         <div class="card">
-          <h3>AI-Native SDLC, Modernization &amp; FinOps</h3>
-          <p>Rolled out spec-driven AI coding and test-generation workflows (AWS Kiro &amp; Amazon Q) with human-in-the-loop review gates, improving DORA metrics, executing a fast-paced FoxPro replacement (£100K+ saved), and cutting AWS OpEx by ~£15K/yr.</p>
-          <div class="tags"><span class="tag">AWS Kiro</span><span class="tag">Amazon Q</span><span class="tag">DORA Metrics</span><span class="tag">Cloud FinOps</span></div>
+          <h3>AI-Native SDLC &amp; FinOps</h3>
+          <p>Rolled out AWS Kiro and Amazon Q with review gates, modernized a legacy system (£100K+ saved), and cut AWS OpEx by ~£15K/yr.</p>
+          <div class="tags"><span class="tag">AWS Kiro</span><span class="tag">Amazon Q</span><span class="tag">DORA</span><span class="tag">FinOps</span></div>
         </div>
         <div class="card">
-          <h3>Low-Latency Pricing &amp; Rating Engine (EEH &amp; ACPQ)</h3>
-          <p>Re-architected the mission-critical EEH Rating &amp; Pricing engine onto a low-latency, event-driven Java 17 / Spring Boot 3.4 microservices stack on AWS (EKS, RDS, S3) with zero escalations across six downstream platforms.</p>
-          <div class="tags"><span class="tag">Java 17</span><span class="tag">Spring Boot 3.4</span><span class="tag">Event-Driven</span><span class="tag">AWS EKS</span></div>
+          <h3>Enterprise Quoting &amp; Pricing Portfolio</h3>
+          <p>Governed delivery predictability, automated contract testing, and release readiness across six downstream integrations (ThoughtSpot, eServeDB, Amdocs).</p>
+          <div class="tags"><span class="tag">Java 17/21</span><span class="tag">Spring Boot</span><span class="tag">Python</span><span class="tag">REST APIs</span></div>
         </div>
         <div class="card">
-          <h3>High-Throughput Transaction &amp; Data Platforms</h3>
-          <p>Architected real-time transaction workflows, SQL/PL-SQL query optimization, and strict SLA incident response governance for high-volume commercial and government transportation platforms.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">SQL / PL-SQL</span><span class="tag">PostgreSQL / Oracle</span><span class="tag">High Availability</span></div>
+          <h3>High-Throughput Data Platforms</h3>
+          <p>Architected high-volume commercial and government backend systems and SQL/PL-SQL pipelines under strict SLA commitments.</p>
+          <div class="tags"><span class="tag">Oracle</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">SQL/PL-SQL</span></div>
         </div>
       </div>
     </section>
 
     <section>
-      <h2>Leadership Experience</h2>
+      <h2>Experience</h2>
       <div class="timeline-item">
-        <div class="role-head"><span>Design Manager (Senior Engineering Manager / Associate Director Equivalent)</span><span>Oct 2015 – Present</span></div>
-        <div class="role-org">British Telecom (BT Group) • Bengaluru &amp; UK</div>
-        <p class="role-desc">Lead, coach, and mentor 5 FTE leads/managers and 28 engineers across backend, architecture, and QA spanning 7 platforms; govern multi-million-rupee budgets, challenge product/business stakeholders on ROI prioritization, enforce DORA production hygiene, and drive Java/Spring Boot cloud architecture and AI engineering adoption.</p>
+        <div class="role-head"><span>Design Manager (Senior EM / Associate Director Capacity)</span><span>Oct 2015 – Present</span></div>
+        <div class="role-org">British Telecom (BT Group) • Bengaluru, India &amp; UK</div>
+        <p class="role-desc">Lead a 33-member cross-geography org (5 direct technical/QA leads and specialists overseeing 28 partner engineers) across a 7-application enterprise quoting, pricing, and rating portfolio.</p>
       </div>
       <div class="timeline-item">
-        <div class="role-head"><span>Senior Software Specialist</span><span>Sep 2010 – Oct 2015</span></div>
-        <div class="role-org">Conduent • India</div>
-        <p class="role-desc">Led architecture, design, and full-stack development of the mission-critical VECTOR transaction and violation processing platform and SQL/PL-SQL database optimization under strict real-time SLAs.</p>
+        <div class="role-head"><span>Technical Lead / Senior Software Engineer</span><span>Sep 2010 – Oct 2015</span></div>
+        <div class="role-org">Conduent (formerly Xerox Business Services) • Bengaluru, India</div>
+        <p class="role-desc">Architected and optimized high-volume commercial and government backend platforms, SQL/PL-SQL pipelines, and developer mentoring programs.</p>
       </div>
       <div class="timeline-item">
-        <div class="role-head"><span>Technical Associate</span><span>Feb 2006 – Sep 2010</span></div>
-        <div class="role-org">Tech Mahindra (Client: British Telecom) • India</div>
-        <p class="role-desc">Built and enhanced distributed telecom backend services for Switch Manager, led technical product demos, resolved critical onsite production incidents, and led a 3-engineer sub-team.</p>
+        <div class="role-head"><span>Software Engineer</span><span>Feb 2006 – Sep 2010</span></div>
+        <div class="role-org">Tech Mahindra • Bengaluru &amp; Pune, India</div>
+        <p class="role-desc">Engineered mission-critical telecom provisioning, billing, and rating modules using Java, C++ (STL), and SQL.</p>
       </div>
     </section>
 
     <section>
-      <h2>Education &amp; Credentials</h2>
+      <h2>Education &amp; Certifications</h2>
       <div class="tags">
-        <span class="tag">IIM Bangalore — Executive General Management Programme (EGMP ’26)</span>
-        <span class="tag">B.Tech in Information Technology — VIT Vellore (2005)</span>
-        <span class="tag">Microsoft Certified: Azure Solutions Architect Expert (AZ-104 / AZ-305)</span>
-        <span class="tag">IBM RAG and Agentic AI Professional Certificate (Advanced Level)</span>
-        <span class="tag">IBM Java Developer</span>
-        <span class="tag">Google Cloud Generative AI Credentials</span>
-        <span class="tag">PCAP – Certified Associate in Python Programming</span>
+        <span class="tag">EGMP-74 — IIM Bangalore (2025 – 2026)</span>
+        <span class="tag">B.Tech Information Technology — VIT Vellore (2001 – 2005)</span>
+        <span class="tag">IBM RAG &amp; Agentic AI Professional Certificate (Advanced)</span>
+        <span class="tag">Google Cloud Generative AI Specialization</span>
+        <span class="tag">Microsoft Certified: Azure Solutions Architect Expert (AZ-305)</span>
+        <span class="tag">Azure Administrator Associate (AZ-104)</span>
+        <span class="tag">PCAP — Certified Associate in Python Programming</span>
       </div>
     </section>
 
-    <footer>
-      © 2027 Samarjit Narayan • Built for fast loading &amp; print-ready executive review.
-    </footer>
+    <footer>© 2027 Samarjit Narayan • Executive Engineering Portfolio</footer>
   </div>
 </body>
 </html>
